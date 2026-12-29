@@ -128,7 +128,7 @@ DODANO
 
 Nowe oprogramowanie windows
 
-https://raw.githubusercontent.com/max4i/geiger_counter_gps/main/jpg/new.jpg
+![Software Setup](jpg/new.jpg)
 
 
 - Geiger counter
