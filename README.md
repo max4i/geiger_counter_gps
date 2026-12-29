@@ -124,7 +124,11 @@ This device is intended for educational and research purposes. Measurements do n
 
 ⭐ If you find this project useful, please give it a star!
 
+DODANO
 
+Nowe oprogramowanie windows
+
+https://raw.githubusercontent.com/max4i/geiger_counter_gps/main/jpg/new.jpg
 
 
 - Geiger counter
